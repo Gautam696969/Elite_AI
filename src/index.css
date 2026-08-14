@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  /* Dark theme colors (default) */
+  --bg-app: #212121;
+  --bg-sidebar: #171717;
+  --bg-sidebar-hover: #212121;
+  --bg-card: #2f2f2f;
+  --bg-card-hover: #383838;
+  --bg-header: #212121;
+  --bg-input: #2f2f2f;
+  --bg-user-bubble: #2f2f2f;
+  --bg-code-header: #1e1e1e;
+  --bg-code-body: #0d0d0d;
+  --bg-modal: #212121;
+  --bg-backdrop: rgba(0, 0, 0, 0.65);
+
+  --text-main: #ececec;
+  --text-muted: #b4b4b4;
+  --text-secondary: #8e8e8e;
+  --border-color: #383838;
+  --border-focus: #10a37f;
+
+  --accent-green: #10a37f;
+  --accent-gold: #eab308;
+  --accent-purple: #ab68ff;
+  --accent-blue: #3b82f6;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme='light'] {
+  --bg-app: #ffffff;
+  --bg-sidebar: #f9f9f9;
+  --bg-sidebar-hover: #ececec;
+  --bg-card: #f4f4f4;
+  --bg-card-hover: #e8e8e8;
+  --bg-header: #ffffff;
+  --bg-input: #f4f4f4;
+  --bg-user-bubble: #f4f4f4;
+  --bg-code-header: #e5e5e5;
+  --bg-code-body: #1e1e1e;
+  --bg-modal: #ffffff;
+  --bg-backdrop: rgba(0, 0, 0, 0.35);
+
+  --text-main: #0d0d0d;
+  --text-muted: #555555;
+  --text-secondary: #777777;
+  --border-color: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-family);
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+[data-theme='light'] ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
