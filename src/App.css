@@ -6,6 +6,9 @@
   position: relative;
   overflow: hidden;
   background-color: var(--bg-app);
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(16, 163, 127, 0.08), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.08), transparent 25%);
 }
 
 .main-chat-area {
@@ -15,7 +18,7 @@
   height: 100vh;
   position: relative;
   overflow: hidden;
-  background-color: var(--bg-app);
+  background: transparent;
 }
 
 /* ==========================================
@@ -38,8 +41,10 @@
 .sidebar {
   width: 260px;
   height: 100vh;
-  background-color: var(--bg-sidebar);
-  border-right: 1px solid var(--border-color);
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-right: 1px solid var(--glass-border);
   display: flex;
   flex-direction: column;
   transition: transform 0.25s ease, width 0.25s ease;
@@ -363,12 +368,14 @@
    ========================================== */
 .chat-header {
   height: 56px;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--glass-border);
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 16px;
-  background-color: var(--bg-header);
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   z-index: 30;
   flex-shrink: 0;
 }
@@ -910,19 +917,24 @@
 }
 
 .chat-input-box {
-  background: var(--bg-input);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
   padding: 12px 14px;
   display: flex;
   flex-direction: column;
   gap: 8px;
   box-shadow: var(--shadow-sm);
-  transition: border-color 0.2s ease;
+  transition: all 0.3s ease;
+  transform: translateY(0);
 }
 
 .chat-input-box:focus-within {
-  border-color: var(--text-secondary);
+  border-color: var(--accent-green);
+  box-shadow: 0 8px 32px var(--accent-green-glow);
+  transform: translateY(-2px);
 }
 
 .input-pills {
@@ -1046,6 +1058,8 @@
   position: fixed;
   inset: 0;
   background: var(--bg-backdrop);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1055,7 +1069,9 @@
 
 .settings-modal {
   background: var(--bg-modal);
-  border: 1px solid var(--border-color);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
   border-radius: 16px;
   width: 100%;
   max-width: 520px;
